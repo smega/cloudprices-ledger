@@ -1,0 +1,27 @@
+{
+ "collector": "43c1bbab47ec",
+ "files": [
+  {
+   "bytes": 466845,
+   "key": "data/cve/2026-12-29/165821Z.jsonl.gz",
+   "sha256": "880ee1040a31449152b2be2635e7fdcf881457adb0058359772babbf79090778"
+  },
+  {
+   "bytes": 17433401,
+   "key": "data/cve/2026-12-29/165821Z.reports.jsonl.gz",
+   "sha256": "0e4a8d5d4d8947fc25a7b33211bc51d53703e56ea3bb097d3dd1195d0318f64b"
+  },
+  {
+   "bytes": 307635,
+   "key": "data/cve/2026-12-29/165821Z.warc.gz",
+   "sha256": "8bdaefd70d83854f70a1328e7b769de33b0050f9d641340ccae6d8ce8430bc8d"
+  }
+ ],
+ "finished_at": "2026-12-29T17:10:51Z",
+ "format": 1,
+ "observed_at": "2026-12-29T16:58:21Z",
+ "previous": null,
+ "status": {
+  "cve/images": "ok 112 of 112 scanned"
+ }
+}
