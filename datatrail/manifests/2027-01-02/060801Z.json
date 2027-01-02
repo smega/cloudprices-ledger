@@ -1,0 +1,167 @@
+{
+ "collector": "674959a4fde2",
+ "files": [
+  {
+   "bytes": 6466,
+   "key": "data/adoption/artifacthub/2027-01-02/060801Z.jsonl.gz",
+   "sha256": "93128507cee595aaaf7574a2ead3acda07dfe78915cbcdfec833f0267e01052f"
+  },
+  {
+   "bytes": 62263,
+   "key": "data/adoption/artifacthub/2027-01-02/060801Z.warc.gz",
+   "sha256": "e291935d21daccc679241eeafc351bf99dab9c8c2761ccd7a30b99f349b5127c"
+  },
+  {
+   "bytes": 33621,
+   "key": "data/adoption/crates/2027-01-02/060801Z.jsonl.gz",
+   "sha256": "e4f6be8e38d3078fdb965da46533743e3d11e6fc4f7bf3cef862bbfa46203a5d"
+  },
+  {
+   "bytes": 164856,
+   "key": "data/adoption/crates/2027-01-02/060801Z.warc.gz",
+   "sha256": "26fcbeecdaff52d732eaa8484888761bb676ba1c2c2067bbf59105a78c868cee"
+  },
+  {
+   "bytes": 29519,
+   "key": "data/adoption/dockerhub/2027-01-02/060801Z.jsonl.gz",
+   "sha256": "a9729b81ec2ead2b8f0b095e1a38c9290e611b29e0464195bb4572df8f194731"
+  },
+  {
+   "bytes": 113481,
+   "key": "data/adoption/dockerhub/2027-01-02/060801Z.warc.gz",
+   "sha256": "99fd4fc503502274d2be5f8b0d6cf305c548aba5dc8ab53afa28bff97c8d5269"
+  },
+  {
+   "bytes": 3284121,
+   "key": "data/adoption/homebrew/2027-01-02/060801Z.jsonl.gz",
+   "sha256": "127b4cb4df6a5acefaaae75136914b982e18812309d1ca3f39737f562b5a3a4d"
+  },
+  {
+   "bytes": 3128139,
+   "key": "data/adoption/homebrew/2027-01-02/060801Z.warc.gz",
+   "sha256": "fdcda2ae8d0abc4dad9322f55226f97357ac3c17022902127c3ea2c30e6d5ead"
+  },
+  {
+   "bytes": 47354,
+   "key": "data/adoption/huggingface/2027-01-02/060801Z.jsonl.gz",
+   "sha256": "1825d092c709014a9a5444f6b0dc02002e4fde1f70d26801da64c9e2816e4ed0"
+  },
+  {
+   "bytes": 273756,
+   "key": "data/adoption/huggingface/2027-01-02/060801Z.warc.gz",
+   "sha256": "5c1aa77e266ac9ed86a2869737a1dc3426d18a49a88d3de9ee7517ac25d7f62d"
+  },
+  {
+   "bytes": 33841,
+   "key": "data/adoption/jetbrains/2027-01-02/060801Z.jsonl.gz",
+   "sha256": "943005b4a8d107b3ccb5a46f7bc604f451caf3508b1edf9cd309296d3e0426e6"
+  },
+  {
+   "bytes": 217830,
+   "key": "data/adoption/jetbrains/2027-01-02/060801Z.warc.gz",
+   "sha256": "8233ce81b6636d0b4e579bb54a3fe7b16de98af0acf8e8c23a5ad80376e9ff7a"
+  },
+  {
+   "bytes": 43478,
+   "key": "data/adoption/openvsx/2027-01-02/060801Z.jsonl.gz",
+   "sha256": "0c59fb50468d847e9c4521534240b9a586df3629a0c892bd8ca0c8197e5eed79"
+  },
+  {
+   "bytes": 150622,
+   "key": "data/adoption/openvsx/2027-01-02/060801Z.warc.gz",
+   "sha256": "928baedf621d4240655dac2b7c0ad07225df427e021ecc79a5a9d80052b9e3ae"
+  },
+  {
+   "bytes": 191926,
+   "key": "data/adoption/terraform/2027-01-02/060801Z.jsonl.gz",
+   "sha256": "bd6993fc6d4c237f671a20c78224ad5786f6421449ae6e5b69137ec18dd2b98c"
+  },
+  {
+   "bytes": 555019,
+   "key": "data/adoption/terraform/2027-01-02/060801Z.warc.gz",
+   "sha256": "f42cf3b7f2be8ea6536445741ad0e898824fb9d3f0c118e6c70def26e3be0a3e"
+  },
+  {
+   "bytes": 248557,
+   "key": "data/adoption/vscode/2027-01-02/060801Z.jsonl.gz",
+   "sha256": "6d20e6da43e87b2b1eaceea9753e5ad15ed1c0fcf12c69e905cf5671fda9bc2f"
+  },
+  {
+   "bytes": 1390085,
+   "key": "data/adoption/vscode/2027-01-02/060801Z.warc.gz",
+   "sha256": "f65b9ad350830a1b9d9c7f1b92b58052bb32efdd1191253cfaab178507c9eb49"
+  },
+  {
+   "bytes": 491465,
+   "key": "data/cve/2027-01-02/060801Z.jsonl.gz",
+   "sha256": "a9645f6c1f7f25bff3978ee188be43ee0d86ab0a05f01340af7d5344e261b0e9"
+  },
+  {
+   "bytes": 18153937,
+   "key": "data/cve/2027-01-02/060801Z.reports.jsonl.gz",
+   "sha256": "25ca45e52853b5deafecb965f3240fef0a05b0d40e1ae20dad798653d651b1c6"
+  },
+  {
+   "bytes": 307990,
+   "key": "data/cve/2027-01-02/060801Z.warc.gz",
+   "sha256": "34638be84e8292d8929b5fa151c5402c272fc8d7115ac7dad9967c4d58c01c15"
+  },
+  {
+   "bytes": 137446,
+   "key": "data/marketplace/2027-01-02/060801Z.checked.jsonl.gz",
+   "sha256": "7b533af5a77247dcb12d3d9dc9194fa0776589567b2f51afff0041308bc2729b"
+  },
+  {
+   "bytes": 2066548,
+   "key": "data/marketplace/2027-01-02/060801Z.listings.jsonl.gz",
+   "sha256": "cbc5878fc52b792065448da8beba923106f377a995e0269924813b4888e22f1b"
+  },
+  {
+   "bytes": 72472742,
+   "key": "data/marketplace/2027-01-02/060801Z.listings.warc.gz",
+   "sha256": "428bf12190904551776cabfba35e28d59d044883855d9b8ab6930021f1bb09d9"
+  },
+  {
+   "bytes": 1084855,
+   "key": "data/marketplace/2027-01-02/060801Z.offers.jsonl.gz",
+   "sha256": "966f19f075d5162d7e1096d80e502e9fa7cca5840f79d536456d5c15406d482b"
+  },
+  {
+   "bytes": 11704413,
+   "key": "data/marketplace/2027-01-02/060801Z.offers.warc.gz",
+   "sha256": "83a0a6e10c8b3184b7a5907dc8cb11faba2af827eef3c7fd8b2fae8add2d0280"
+  },
+  {
+   "bytes": 10282175,
+   "key": "data/mcp/2027-01-02/060801Z.jsonl.gz",
+   "sha256": "fd4cc8c50cd9160c55d6c8ea9e4a04ff0f57a1089d0b3a810c54186879e2a30b"
+  },
+  {
+   "bytes": 18112659,
+   "key": "data/mcp/2027-01-02/060801Z.warc.gz",
+   "sha256": "f7b06ff6cdbcc2835a45086f01e7dad3dcccd0b427318bf892089bff32c4b9ec"
+  }
+ ],
+ "finished_at": "2027-01-02T06:46:51Z",
+ "format": 1,
+ "observed_at": "2027-01-02T06:08:01Z",
+ "previous": {
+  "key": "manifests/2027-01-01/060825Z.json",
+  "sha256": "bceaef995eca1f560d6dde66974e0f3e82b13e553d40909a2b81aa96c12e4240"
+ },
+ "status": {
+  "adoption/artifacthub": "ok 300 rows",
+  "adoption/crates": "ok 1000 rows",
+  "adoption/dockerhub": "ok 1175 rows",
+  "adoption/homebrew": "ok 208386 rows",
+  "adoption/huggingface": "ok 1500 rows",
+  "adoption/jetbrains": "ok 1000 rows",
+  "adoption/openvsx": "ok 1000 rows",
+  "adoption/terraform": "ok 8181 rows",
+  "adoption/vscode": "ok 5000 rows",
+  "cve/images": "ok 112 of 112 scanned",
+  "marketplace/catalog": "ok 49696 of 49731 listings",
+  "marketplace/prices": "ok 2144 offers checked, 2046 stored ( 2041 first seen, 5 changed ), 0 failed",
+  "mcp/registry": "ok 114609 servers"
+ }
+}
